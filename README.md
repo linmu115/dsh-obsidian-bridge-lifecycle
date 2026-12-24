@@ -63,3 +63,8 @@ node node_modules/vitest/vitest.mjs run
 ```
 
 详细验证与限制见 [单桥发布报告](docs/changes/2026-09-18-single-bridge-package.md)；多 Vault 机制见 [绑定与路由报告](docs/changes/2026-09-18-vault-binding-routing.md)。真实实例安装与 Vault 验收需要独立执行，本次源码发布调整没有修改真实配置。
+
+
+## 许可协议
+
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。第三方代码、数据及其他素材沿用各自的许可条款。
